@@ -433,48 +433,6 @@
   width: 100%;
 }
 
-.language-button {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.75rem;
-  padding: 1rem;
-  font-size: 1.1rem;
-  font-weight: 600;
-  border-radius: 0.75rem;
-  transition: all 0.3s ease;
-  cursor: pointer;
-  width: 100%;
-  border: 2px solid transparent;
-}
-
-.english-button {
-  background-color: #2563eb;
-  color: white;
-}
-
-.english-button:hover:not(:disabled) {
-  background-color: #1d4ed8;
-  transform: translateY(-2px);
-  box-shadow: 0 8px 16px rgba(37, 99, 235, 0.3);
-}
-
-.swahili-button {
-  background-color: #16a34a;
-  color: white;
-}
-
-.swahili-button:hover:not(:disabled) {
-  background-color: #15803d;
-  transform: translateY(-2px);
-  box-shadow: 0 8px 16px rgba(22, 163, 74, 0.3);
-}
-
-.language-flag {
-  font-size: 1.5rem;
-  display: inline-block;
-}
-
 .welcome-footer {
   font-size: 0.875rem;
   color: var(--muted-foreground);

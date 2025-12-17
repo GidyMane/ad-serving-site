@@ -43,9 +43,9 @@ export function WelcomeScreen({ onLanguageSelect }: WelcomeScreenProps) {
               size="lg"
               onClick={() => handleLanguageSelect('en')}
               disabled={isLoading}
-              className="language-button english-button"
+              className="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold text-lg h-12 rounded-lg transition-all hover:translate-y-[-2px] hover:shadow-lg"
             >
-              <span className="language-flag">🇬🇧</span>
+              <span className="text-2xl mr-2">🇬🇧</span>
               English
             </Button>
 
@@ -53,9 +53,9 @@ export function WelcomeScreen({ onLanguageSelect }: WelcomeScreenProps) {
               size="lg"
               onClick={() => handleLanguageSelect('sw')}
               disabled={isLoading}
-              className="language-button swahili-button"
+              className="w-full bg-green-600 hover:bg-green-700 text-white font-semibold text-lg h-12 rounded-lg transition-all hover:translate-y-[-2px] hover:shadow-lg"
             >
-              <span className="language-flag">🇰🇪</span>
+              <span className="text-2xl mr-2">🇰🇪</span>
               Kiswahili
             </Button>
           </div>

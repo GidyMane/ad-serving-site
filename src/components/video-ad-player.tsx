@@ -100,7 +100,7 @@ export function VideoAdPlayer({
               onClick={onClose}
               variant="outline"
               size="lg"
-              className="flex-1 min-w-[150px]"
+              className="flex-1"
             >
               {closeText}
             </Button>
@@ -108,7 +108,7 @@ export function VideoAdPlayer({
             <Button
               onClick={onContinue}
               size="lg"
-              className="flex-1 min-w-[150px] bg-blue-600 hover:bg-blue-700 text-white"
+              className="flex-1 bg-blue-600 hover:bg-blue-700 text-white font-semibold"
             >
               {continueText}
             </Button>
